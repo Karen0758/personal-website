@@ -143,3 +143,25 @@ nav{position:relative}
 .night .dash-entry,.night .dash-entry:hover{background:#efc103;color:#263b2b}
 @media(max-width:740px){.impact-head{margin-bottom:18px}.dash-entry{padding:6px 14px;font-size:13px}}
 .reach a,.reach b{line-height:1.45}
+
+/* WebP picture wrappers should not affect layout */
+picture{display:contents}
+
+/* PaperMap 3D loading state */
+.demo{position:relative}
+.paper-stage{position:relative}
+.paper-loading{position:absolute;left:12px;bottom:12px;display:inline-flex;align-items:center;gap:9px;max-width:calc(100% - 24px);padding:6px 12px;border-radius:999px;background:rgba(252,251,245,.9);color:#50634c;font-size:13px;line-height:1.4;box-shadow:0 2px 10px rgba(38,59,43,.12);pointer-events:none;transition:opacity .35s ease,visibility .35s ease;z-index:2}
+.paper-loading[data-state=ready],.paper-loading[data-state=off]{opacity:0;visibility:hidden}
+.paper-loading-bar{position:relative;flex:none;width:34px;height:4px;border-radius:2px;background:#dfe6cf;overflow:hidden}
+.paper-loading-bar i{position:absolute;top:0;bottom:0;left:0;width:40%;border-radius:2px;background:#547d39;animation:paper-loading-slide 1.3s ease-in-out infinite}
+@keyframes paper-loading-slide{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+.paper-loading[data-state=failed]{pointer-events:auto;color:#263b2b}
+.paper-loading[data-state=failed] .paper-loading-bar{display:none}
+.paper-retry{pointer-events:auto;padding:2px 10px;border-radius:999px;background:#efc103;color:#263b2b;font-size:12px;font-weight:600;line-height:1.5}
+.paper-retry:hover,.paper-retry:focus-visible{background:#f6d356}
+.night .paper-loading{background:rgba(39,62,43,.92);color:#c1cdb5;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.night .paper-loading-bar{background:#3b5239}
+.night .paper-loading-bar i{background:#bdd27e}
+.night .paper-loading[data-state=failed]{color:#f8f7df}
+@media(max-width:740px){.paper-loading{left:8px;padding:5px 10px;font-size:12px}.paper-loading-bar{width:26px}}
+@media(prefers-reduced-motion:reduce){.paper-loading-bar i{animation:none;width:100%;opacity:.5}}
