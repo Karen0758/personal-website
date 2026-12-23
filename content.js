@@ -115,6 +115,16 @@ const profile={
       "hidden": false
     }
   ],
+  "posts": [
+    {
+      "title": "A I 做网页这件事，可能被我们低估了",
+      "date": "2026-12-11",
+      "summary": "从过去一年走红的 AI 网页产品出发，聊聊一些正在出现的新趋势与机会。",
+      "url": "https://mp.weixin.qq.com/s/tAik8fsduKlgvjDAAAslFg",
+      "body": "",
+      "hidden": false
+    }
+  ],
   "redViews": 11746,
   "redLikes": 881,
   "red2Views": 37236,
